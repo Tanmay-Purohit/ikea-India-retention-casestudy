@@ -21,4 +21,4 @@ Urban India sees strong first-time acquisition for IKEA, yet **58%** of buyers d
 - **Sampling Guardrail:** Avoids survivorship bias by sampling churned one-time buyers, complaint logs, and switchers alongside a small repeat-buyer contrast group.
 
 ## Deliverables
-- [Presentation Deck](./case_study_-_IKEA_.pdf)
+- [Presentation Deck](./case%20study%20-%20IKEA%20.pdf)
